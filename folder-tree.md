@@ -1,4 +1,4 @@
 ##Folder Structure
 ##To make sure everything is clean and order, please follow below folder Structure.
-*/yourrootpath/view/github/charity create in the same pattern so that our project complies any future changes to build.
-*Initiate git and clone the charity remote repo here in /yourroot/view/github/charity/
+* /yourrootpath/view/github/charity create in the same pattern so that our project complies any future changes to build.
+* Initiate git and clone the charity remote repo here in /yourroot/view/github/charity/
