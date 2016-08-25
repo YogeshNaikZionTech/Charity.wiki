@@ -4,7 +4,6 @@
 
 ### Windows
 * The best option is to use github windows client from <a href="https://help.github.com/articles/getting-started-with-github-for-windows" target="_blank">here</a>
-* The next best option is to install TortoiseGit from <a href="http://code.google.com/p/tortoisegit" target="_blank">here</a>
 * Optionally, you can also install git command line tools from <a href="http://git-scm.com/downloads" target="_blank">here</a>
 
 ### Linux
@@ -23,8 +22,8 @@
 
 ## 2. Git config
 * Initial git global configuration setup by issuing the commands on a terminal
-* **git config --global user.name "user name"**, same as the one used to create github account.
-* **git config --global user.email sagark@ziontech.com**, replace with you own email used during create github account
+* **git config --global user.name "sandeepyadavm"**, same as the one used to create github account(use your username).
+* **git config --global user.email ssandeepyadavm@ziontech.com**, replace with you own email used during create github account
 
 ## 3. Github SSH keys
 
