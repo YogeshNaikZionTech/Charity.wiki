@@ -36,14 +36,14 @@
 ## View
 * Follow Git setup [instructions](Git-Setup)
 * Clone git project from github, this is a one time activity
-* Change directory to some folder, i.e c:\views or $HOME/views
+* Change directory to some folder, i.e c:\views\github\
 * Issue command **git clone git@github.com:ZionTech/oneteam.git**
 * New view with folder **oneteam** will be created
 
 
 ## Build instructions
 * Open a command window or terminal
-* Change directory to charity view folder, i.e c:\views\github\charity 
+* Change directory to charity view folder, i.e c:\views\github\
 * Issue command **gradle clean build cleanEclipse eclipse**
 * This should build the projects using gradle and produce the eclipse projects as part of build it runs the JUnit tests
 * After build, launch eclipse and file->import->general->existing project to workspace and slect the projects at root, i.e c:\views\github\charity 
