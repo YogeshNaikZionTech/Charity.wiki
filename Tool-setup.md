@@ -37,7 +37,7 @@
 * Follow Git setup [instructions](Git-Setup)
 * Clone git project from github, this is a one time activity
 * Change directory to some folder, i.e c:\views\github\
-* Issue command **git clone git@github.com:ZionTech/oneteam.git**
+* Issue command **git clone git@github.com:*****/charity.git**
 * New view with folder **oneteam** will be created
 
 
