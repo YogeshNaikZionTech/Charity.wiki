@@ -1,7 +1,7 @@
 Welcome to the Charity wiki!
 
 ## Git
-* Git setup [instructions](git-setup-instructions)
+* Git setup [instructions](Git-setup)
 
 ## Folder Tree setup
 * Folder Tree [instructions](folder-tree)
