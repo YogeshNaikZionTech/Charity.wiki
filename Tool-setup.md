@@ -37,13 +37,16 @@
 * Follow Git setup [instructions](Git-Setup)
 * Clone git project from github, this is a one time activity
 * Change directory to some folder, i.e c:\views\github\
-* Issue command **git clone git@github.com:*****/charity.git**
-* New view with folder **oneteam** will be created
+* Issue command **https://github.com/YogeshNaikZionTech/Charity.git**
+* New view with folder **charity** will be created
+##Make sure you create a new local branch before proceeding to next step by issuing the following command
+*git checkout [yourbranchnamewithoutbrackets]
+* Once we start developing branch name can be a feature,bug,improvement or a functionality.
 
 
 ## Build instructions
 * Open a command window or terminal
-* Change directory to charity view folder, i.e c:\views\github\
+* Change directory to charity view folder, i.e c:\views\github\charity
 * Issue command **gradle clean build cleanEclipse eclipse**
 * This should build the projects using gradle and produce the eclipse projects as part of build it runs the JUnit tests
 * After build, launch eclipse and file->import->general->existing project to workspace and slect the projects at root, i.e c:\views\github\charity 
