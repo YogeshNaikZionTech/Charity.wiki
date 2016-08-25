@@ -25,6 +25,9 @@
 * Download tomcat 7.x latest version from <a href="http://tomcat.apache.org/" target="_blank">here</a>
 * Unzip tomcat to a foler.
 
+###Eclipse and tomcat integration
+*Please follow this tutorial to set up tomcat in eclipse <a href="https://www.youtube.com/watch?v=h4-mIYDsaVk" target="_blank">here</a>
+
 ## Environment
 * Make sure environment variables JAVA_HOME, GRADLE_HOME and GRADLE_USER_HOME are set
 * Make sure JAVA_HOME/bin and GRADLE_HOME/bin are in the PATH environment variable
