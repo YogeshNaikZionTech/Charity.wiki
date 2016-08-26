@@ -7,7 +7,7 @@
 This will be your finaldirectory strucutes
 
 --Charity
-  --software(tomcat, eclise etc will go in this directory)
-  --view
-    --github(you will close charity repo here)
-      --charity
+ software(tomcat, eclise etc will go in this directory)
+ view
+ github(you will clone charity repo here)
+ charity
